@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fortech-products-srl/aiperion-canvas": "0.1.218-rc-feat-hums-c4fb5ba",
     "@xyflow/react": "12.10.2",
     "react": "19.2.6",
     "react-dom": "19.2.6"
